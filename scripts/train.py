@@ -34,7 +34,7 @@ except ImportError:
 
 def main():
     # Configuration
-    DATA_PATH = Path('data/insurance-demographic-health.csv')
+    DATA_PATH = Path('/home/modyndiayediop/actuariat/Examen-actuariat/data/insurance-demographic-health.csv')
     TARGET = 'claim'
 
     try:
